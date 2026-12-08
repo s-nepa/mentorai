@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Office / OS
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

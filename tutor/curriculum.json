@@ -1,0 +1,102 @@
+{
+  "discipline": "Основы Python и анализа данных",
+  "target": "уверенно решать задачи на pandas и строить базовые графики",
+  "skills": [
+    {
+      "id": "syntax",
+      "name": "Синтаксис Python и типы данных",
+      "prerequisites": [],
+      "difficulty": 1,
+      "minutes": 60,
+      "activities": {
+        "explain": "Переменные, числа, строки, списки, словари: что где хранится",
+        "practice": "10 коротких задач на преобразование типов",
+        "assess": "Квиз из 8 вопросов с разбором ошибок"
+      }
+    },
+    {
+      "id": "control",
+      "name": "Условия и циклы",
+      "prerequisites": ["syntax"],
+      "difficulty": 2,
+      "minutes": 75,
+      "activities": {
+        "explain": "if/elif/else, for, while и типичные ошибки с отступами",
+        "practice": "Задачи на FizzBuzz, суммы и фильтрацию списков",
+        "assess": "5 задач с автопроверкой тестами"
+      }
+    },
+    {
+      "id": "functions",
+      "name": "Функции и модули",
+      "prerequisites": ["control"],
+      "difficulty": 2,
+      "minutes": 80,
+      "activities": {
+        "explain": "Аргументы, возврат, области видимости, импорты",
+        "practice": "Разбить монолитный скрипт на функции",
+        "assess": "Рефакторинг-задача с тестами"
+      }
+    },
+    {
+      "id": "files",
+      "name": "Файлы и обработка ошибок",
+      "prerequisites": ["functions"],
+      "difficulty": 3,
+      "minutes": 80,
+      "activities": {
+        "explain": "Чтение CSV, контекстные менеджеры, try/except",
+        "practice": "Прочитать грязный CSV и посчитать статистику",
+        "assess": "Задача на устойчивость к битым строкам"
+      }
+    },
+    {
+      "id": "numpy",
+      "name": "Векторные вычисления в NumPy",
+      "prerequisites": ["functions"],
+      "difficulty": 3,
+      "minutes": 90,
+      "activities": {
+        "explain": "Массивы, broadcasting, оси и срезы",
+        "practice": "Переписать цикл в векторную операцию",
+        "assess": "Бенчмарк: сравнить время двух решений"
+      }
+    },
+    {
+      "id": "pandas",
+      "name": "Таблицы и агрегаты в pandas",
+      "prerequisites": ["numpy", "files"],
+      "difficulty": 4,
+      "minutes": 120,
+      "activities": {
+        "explain": "DataFrame, выборки, groupby, пропуски",
+        "practice": "Собрать отчёт по продажам из трёх таблиц",
+        "assess": "Задача с проверкой ожидаемых агрегатов"
+      }
+    },
+    {
+      "id": "viz",
+      "name": "Визуализация данных",
+      "prerequisites": ["pandas"],
+      "difficulty": 3,
+      "minutes": 90,
+      "activities": {
+        "explain": "Выбор графика под вопрос, подписи и масштаб",
+        "practice": "Построить 3 графика по одному датасету",
+        "assess": "Защита выбора типа графика"
+      }
+    },
+    {
+      "id": "story",
+      "name": "Выводы и интерпретация",
+      "prerequisites": ["viz"],
+      "difficulty": 4,
+      "minutes": 60,
+      "activities": {
+        "explain": "Как от графика перейти к решению и не соврать с корреляцией",
+        "practice": "Написать 5 выводов с числами",
+        "assess": "Мини-отчёт с рубрикой"
+      }
+    }
+  ]
+}
