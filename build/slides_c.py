@@ -288,7 +288,7 @@ def slide_final(prs):
     text(s, MARGIN + Inches(0.3), Inches(4.66), Inches(5.2), Inches(0.28),
          [{"t": "РЕПОЗИТОРИЙ ПРОЕКТА", "sz": 9.5, "b": True, "c": LIGHT}])
     text(s, MARGIN + Inches(0.3), Inches(4.94), Inches(10.9), Inches(0.6),
-         [{"t": "github.com/s_nepa/mentorai  ·  прототип: python -m tutor.cli",
+         [{"t": "github.com/s-nepa/mentorai  ·  прототип: python -m tutor.cli",
            "sz": 17, "b": True, "c": PAPER}])
 
     text(s, MARGIN, Inches(5.94), Inches(7.6), Inches(0.5),
